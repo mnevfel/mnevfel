@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="mnevfel" width="360">
+  <img src="assets/header-light.svg" alt="mnevfel" width="220">
 </picture>
 
 # Mustafa Nevfel
