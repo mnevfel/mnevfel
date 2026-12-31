@@ -34,6 +34,7 @@ COMMIT;                      -- on any error, including 23505: ROLLBACK
 
 ## Open source
 
+- `2026-12-15` [pg-faults](https://github.com/mnevfel/pg-faults): Postgres-aware fault-injection proxy for testing what your client does when the wire breaks (Rust)
 - `2026-11-13` [pg-gapless](https://github.com/mnevfel/pg-gapless): Gapless invoice and receipt numbers in PostgreSQL for Node.js, safe under retries and rollbacks
 
 ## Work
